@@ -273,3 +273,15 @@ button{
   z-index:9999;
   will-change:transform,opacity;
 }
+
+body, h1, p, div, span, button {
+  direction: ltr;
+  unicode-bidi: isolate;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+}
+
+.text-box, .small-text, .page, .note, .wish-title {
+  direction: ltr;
+  unicode-bidi: plaintext;
+}
